@@ -1,1 +1,3 @@
-SWXDKIM
+Generate an APP Introduction: This is an application about the observation ability of multi-color hand-painted natural landscape patterns. In the start interface, you can choose different natural images to start. Many of these landscape images are similar, and the number of different images corresponds to different countdown seconds. These patterns are something you have never seen before. After starting, you will see multiple images with a countdown. At this time, you need to remember their positions. After the countdown ends, the positions of the two images will be randomly changed. You need to find one of the changed images to continue!
+
+# **EMAIL:[fadfargqpsnxod@icloud.com](mailto:fadfargqpsnxod@icloud.com)**
